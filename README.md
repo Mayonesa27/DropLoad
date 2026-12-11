@@ -29,20 +29,20 @@ puede cancelar o reanudar.
 
 ## 🚀 Características
 
-| | |
+| Caracteristica | Descripción |
 | --- | --- |
-| 👀 **Vista previa** | Título, autor, duración y calidades antes de descargar. |
-| 📥 **Cola simultánea** | Varias descargas a la vez, con progreso, velocidad y tiempo. |
-| 💾 **Cola persistente** | Las tareas pendientes se recuperan al abrir. |
-| ⏯️ **Reanudables** | Continúa desde el archivo parcial. |
-| 🎬 **Vídeo o audio** | MP4 o solo audio, con formato y bitrate. |
-| 📃 **Listas** | Completas o por rango (`1-5,8`). |
-| 🔗 **Varias URLs** | Una por línea, sin duplicados. |
-| 🧠 **Perfiles por sitio** | Recuerda formato y calidad por dominio. |
-| 💬 **Subtítulos y miniaturas** | Idiomas elegibles, incrustadas o como archivo. |
-| 📋 **Portapapeles** | Opcional: rellena el campo, no descarga solo. |
-| 💽 **Espacio libre** | Aviso antes de empezar. |
-| 🕘 **Historial** | Exportable a CSV y modo consola. |
+| **Vista previa** | Título, autor, duración y calidades antes de descargar. |
+| **Cola simultánea** | Varias descargas a la vez, con progreso, velocidad y tiempo. |
+| **Cola persistente** | Las tareas pendientes se recuperan al abrir. |
+| **Reanudables** | Continúa desde el archivo parcial. |
+| **Vídeo o audio** | MP4 o solo audio, con formato y bitrate. |
+| **Listas** | Completas o por rango (`1-5,8`). |
+| **Varias URLs** | Una por línea, sin duplicados. |
+| **Perfiles por sitio** | Recuerda formato y calidad por dominio. |
+| **Subtítulos y miniaturas** | Idiomas elegibles, incrustadas o como archivo. |
+| **Portapapeles** | Opcional: rellena el campo, no descarga solo. |
+| **Espacio libre** | Aviso antes de empezar. |
+| **Historial** | Exportable a CSV y modo consola. |
 
 ## 🧰 Tecnologías
 
