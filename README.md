@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="DropLoad-v3.0.0/assets/logo2.png" alt="DropLoad" width="140">
+<img src="assets/logo2.png" alt="DropLoad" width="140">
 
 # DropLoad
 
