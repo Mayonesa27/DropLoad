@@ -1,0 +1,10 @@
+# Compilacion y temporales
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# FFmpeg (va dentro del ejecutable; no se sube al repositorio)
+ffmpeg_bin/

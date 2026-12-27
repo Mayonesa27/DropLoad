@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="assets/logo1.png" alt="DropLoad" width="140">
+<img src="assets/logo2.png" alt="DropLoad" width="140">
 
 # DropLoad
 
 **Tu descargador de vídeo y audio, en el escritorio.**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows11&logoColor=white)
+![64 bits](https://img.shields.io/badge/arquitectura-x64%20%2F%2064%20bits-4B5563?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/Interfaz-PyQt6-41CD52?style=flat-square)
 ![yt-dlp](https://img.shields.io/badge/Motor-yt--dlp-ff0000?style=flat-square)
@@ -52,7 +53,7 @@ puede cancelar o reanudar.
 | Interfaz | PyQt6 |
 | Descargas | yt-dlp |
 | Medios | FFmpeg |
-| Datos | JSON en `%APPDATA%\DropLoad\` |
+| Datos | JSON y FFmpeg en `%APPDATA%\DropLoad\` |
 | Ejecutable | PyInstaller |
 
 ## 📖 Uso
@@ -62,7 +63,8 @@ puede cancelar o reanudar.
 3. Elige calidad, formato y carpeta de destino.
 4. Pulsa **Añadir a la cola**.
 
-> FFmpeg va en la carpeta `ffmpeg_bin`, junto al ejecutable. No la separes.
+> FFmpeg va dentro del ejecutable. La primera vez que arranca se copia a
+> `%APPDATA%\DropLoad\ffmpeg_bin`, así que no hay carpetas que colocar al lado.
 
 ---
 
